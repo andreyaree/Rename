@@ -11,7 +11,7 @@ namespace Anare.Terraria.TShock.Rename
     {
         public PingPlugin(Main game) : base(game) { }
         public override string Name => "Rename";
-        public override Version Version => new(2026, 12, 27);
+        public override Version Version => new(2026, 12, 28);
         public override string Author => "andreyaree";
         public override string Description => "Changes nickname";
 
