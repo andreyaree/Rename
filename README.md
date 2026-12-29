@@ -29,10 +29,10 @@ Place the [plugin's .dll](https://github.com/andreyaree/Rename/releases) file in
 
 ## <img width="32" height="26" alt="image" src="https://github.com/user-attachments/assets/1f095bbb-bd1f-431c-8bd9-1458ff58222b"/> How to Use
 Open the chat and start your command with `/` if you want others to be notified of your change; if you prefer not to notify them, start the command with `.` instead. Then, specify the target and the new name. For example:
-> .rename Character NewCoolName
+> .rename Character VeryCoolName
 
 To reset the name:
-> .resetname NewCoolName
+> .resetname VeryCoolName
 
 *Don't forget to grant the `rename.self` permission so that a player can at least rename themselves.*
 | Command | Permission | Description |
