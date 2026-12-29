@@ -185,7 +185,7 @@ namespace Anare.Terraria.TShock.Rename
              */
             plr.SendMessage($"Rename Syntax and Example. {"Anare Plugin".Color(TShockAPI.Utils.BoldHighlight)}", Color.White);
             plr.SendMessage($"{"rename".Color(TShockAPI.Utils.BoldHighlight)} <{"player".Color(TShockAPI.Utils.RedHighlight)}> <{"name".Color(TShockAPI.Utils.PinkHighlight)}>", Color.White);
-            plr.SendMessage($"Example usage: {"rename".Color(TShockAPI.Utils.BoldHighlight)} {plr.Name.Color(TShockAPI.Utils.RedHighlight)} <{"Character:".Color(TShockAPI.Utils.PinkHighlight)}>", Color.White);
+            plr.SendMessage($"Example usage: {"rename".Color(TShockAPI.Utils.BoldHighlight)} {plr.Name.Color(TShockAPI.Utils.RedHighlight)} {"VeryCoolName".Color(TShockAPI.Utils.PinkHighlight)}", Color.White);
             plr.SendMessage($"To execute this command silently, use {TShockAPI.Commands.SilentSpecifier.Color(TShockAPI.Utils.GreenHighlight)} instead of {TShockAPI.Commands.Specifier.Color(TShockAPI.Utils.RedHighlight)}", Color.White);
         }
 
