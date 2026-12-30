@@ -9,13 +9,13 @@
 
   <ItemGroup>
     <Reference Include="OTAPI">
-      <HintPath>..\Anare.Terraria.TShock.Ping\refs\OTAPI.dll</HintPath>
+      <HintPath>refs\OTAPI.dll</HintPath>
     </Reference>
     <Reference Include="TerrariaServer">
-      <HintPath>..\Anare.Terraria.TShock.Ping\refs\TerrariaServer.dll</HintPath>
+      <HintPath>refs\TerrariaServer.dll</HintPath>
     </Reference>
     <Reference Include="TShockAPI">
-      <HintPath>..\Anare.Terraria.TShock.Ping\refs\TShockAPI.dll</HintPath>
+      <HintPath>refs\TShockAPI.dll</HintPath>
     </Reference>
   </ItemGroup>
 
