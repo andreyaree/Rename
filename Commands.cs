@@ -105,7 +105,7 @@ namespace Anare.Terraria.TShock.Rename
 
             if (args.Parameters.Count < 1)
             {
-                ShowResetNameHelp(plr);
+                ShowResetnameHelp(plr);
                 return;
             }
 
@@ -193,7 +193,7 @@ namespace Anare.Terraria.TShock.Rename
         /// Shows /resetname help in the chat to a player.
         /// </summary>
         /// <param name="plr">Player to whom the message is shown.</param>
-        private static void ShowResetNameHelp(TSPlayer plr)
+        private static void ShowResetnameHelp(TSPlayer plr)
         {
             plr.SendMessage($"Resetname Syntax and Example. {"Anare Plugin".Color(TShockAPI.Utils.BoldHighlight)}", Color.White);
             plr.SendMessage($"{"resetname".Color(TShockAPI.Utils.BoldHighlight)} <{"player".Color(TShockAPI.Utils.RedHighlight)}>", Color.White);
